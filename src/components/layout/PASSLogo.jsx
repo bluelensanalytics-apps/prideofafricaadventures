@@ -1,0 +1,1 @@
+import React from 'react';export default function PAASLogo({ scrolled = false, size = 'default' }) {  const h = size === 'sm' ? 44 : 56;  return (    <img      src="https://media.base44.com/images/public/6a327b79904368433b987e8e/baa80d9da_logo_light-01.png"      alt="Pride of Africa Adventures & Safaris"      style={{ height: h, width: 'auto' }}    />  );}
